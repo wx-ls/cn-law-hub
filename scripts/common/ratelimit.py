@@ -1,4 +1,4 @@
-# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
+# Modified by wx-ls (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Smart rate limiter and HTTP client with retry/429 handling."""
 
 import random

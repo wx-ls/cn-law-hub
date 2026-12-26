@@ -1,8 +1,8 @@
 # CN Law Hub — 中国法条检索 / PRC Statute & Regulation Search for AI Agents
 
-[![GitHub](https://img.shields.io/badge/GitHub-palblast%2Fcn--law--hub-blue)](https://github.com/palblast/cn-law-hub) [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE) [![小红书](https://img.shields.io/badge/小红书-RedSkill%20市场-red)](http://xhslink.cn/o/3HYck1C99xr)
+[![GitHub](https://img.shields.io/badge/GitHub-wx-ls%2Fcn--law--hub-blue)](https://github.com/wx-ls/cn-law-hub) [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE) [![小红书](https://img.shields.io/badge/小红书-RedSkill%20市场-red)](http://xhslink.cn/o/3HYck1C99xr)
 
-> **衍生版本说明**：本仓库（`palblast/cn-law-hub`）基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（`8a62d5c`，Apache-2.0）修改维护。本人修改及本衍生发行版本采用 [`MITNC-1.1`](LICENSE) 许可，原上游代码保留 Apache-2.0（见 [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0)）与 [`NOTICE`](NOTICE) 声明。
+> **衍生版本说明**：本仓库（`wx-ls/cn-law-hub`）基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（`8a62d5c`，Apache-2.0）修改维护。本人修改及本衍生发行版本采用 [`MITNC-1.1`](LICENSE) 许可，原上游代码保留 Apache-2.0（见 [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0)）与 [`NOTICE`](NOTICE) 声明。
 
 面向 Claude Code、Codex、Kimi 等 AI Agent 的中国大陆法条与法律法规检索 Skill，直接检索全国人大、国务院、司法部、最高人民法院等 10 个官方来源，支持具体条文检索、跨法规正文搜索、现行有效筛选与官方原文下载。
 
@@ -120,13 +120,13 @@ pip install "mcp>=2.0.0"
 | 依赖 | 仅 `requirements.txt` | 额外 `pip install "mcp>=2.0.0"` |
 | 配置 | agent 注册 skill | 见 `references/mcp_setup.md`；Claude Code 自动读 `.mcp.json` |
 
-发布版请从 [Releases](https://github.com/palblast/cn-law-hub/releases) 下载 `Source code` 压缩包。
+发布版请从 [Releases](https://github.com/wx-ls/cn-law-hub/releases) 下载 `Source code` 压缩包。
 
 #### 方式 A：Skill 版（用 Agent 自动配置）
 
 直接把仓库链接丢给 agent，让它自己完成下载、安装依赖和注册 skill。复制以下提示词即可：
 
-> 请安装并配置这个 Skill：https://github.com/palblast/cn-law-hub/releases
+> 请安装并配置这个 Skill：https://github.com/wx-ls/cn-law-hub/releases
 >
 > 从上述 release 下载 Source code 压缩包，或 clone 仓库。先阅读仓库中的 SKILL.md 和 references/setup.md，并识别当前平台正确的 skills 目录。不要直接把整个仓库复制到最终安装目录；请先下载到临时目录，再仅安装以下运行时文件：
 > - `SKILL.md`
@@ -423,7 +423,7 @@ cn-law-hub/
 
 本工具仅用于学习、研究、合规核验与个人/机构内部的辅助检索。请遵守 `flk.npc.gov.cn`、`gov.cn`、`treaty.mfa.gov.cn`、`xzfg.moj.gov.cn`、`12371.cn`、`mod.gov.cn`、`fgk.chinatax.gov.cn`、`mee.gov.cn` 和 `court.gov.cn` 等官方数据库的使用规则，避免高频请求、重复批量抓取或对目标网站造成额外负担。
 
-本仓库（`palblast/cn-law-hub`）是基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（提交 `8a62d5c`，Apache-2.0）修改而成的衍生发行版本：
+本仓库（`wx-ls/cn-law-hub`）是基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（提交 `8a62d5c`，Apache-2.0）修改而成的衍生发行版本：
 
 - **本衍生分支修改及整体分发**：采用 **MIT + No Capture License (`MITNC-1.1`)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`，非 OSI 开源协议，允许非排除方商用与修改，详见 [LICENSE](LICENSE)）。
 - **原上游代码与第三方贡献**：原作者 `ZongziForu` 原始代码仍保留 **Apache License 2.0** 授权（全文保留在 [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)），署名与权属说明详见 [NOTICE](NOTICE)。
@@ -535,9 +535,9 @@ The official databases are Chinese-language sources; Chinese keywords and offici
 
 ## Disclaimer
 
-This repository (`palblast/cn-law-hub`) is a derivative distribution based on upstream [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub) (commit `8a62d5c`, Apache-2.0):
+This repository (`wx-ls/cn-law-hub`) is a derivative distribution based on upstream [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub) (commit `8a62d5c`, Apache-2.0):
 
-- **Modifications by `palblast` and this derivative distribution as a whole** are licensed under the **MIT + No Capture License (`MITNC-1.1`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`, source-available, not OSI Open Source; commercial use and modification permitted for non-Excluded Parties — see [LICENSE](LICENSE)).
+- **Modifications by `wx-ls` and this derivative distribution as a whole** are licensed under the **MIT + No Capture License (`MITNC-1.1`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`, source-available, not OSI Open Source; commercial use and modification permitted for non-Excluded Parties — see [LICENSE](LICENSE)).
 - **Original upstream portions authored by `ZongziForu` and third-party contributions** remain under the **Apache License 2.0** (full text preserved in [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)) and the attribution/ownership terms in [NOTICE](NOTICE).
 
 Historically, the upstream project used a temporary competition license (CN Law Hub Temporary Competition License v1.1) to restrict use of the tool as a core feature of entries in the 4th Data Rule-of-Law Experimental Model Competition (第四届大学生数据法治实验模型竞赛) before 2026-09-21. By its own Section 8, that restriction expired automatically at 2026-09-21 00:00:00 CST, and the upstream project has been licensed under Apache-2.0 since. The full text of that license remains available in the git history.

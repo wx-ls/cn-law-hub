@@ -1,6 +1,6 @@
 # 外交条约库 (treaty.mfa.gov.cn) 参考
 
-<!-- Modified by palblast (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
+<!-- Modified by wx-ls (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
 
 ## 数据源
 

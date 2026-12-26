@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
+# Modified by wx-ls (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 Download/search tax regulations from the State Taxation Administration (国家税务总局政策法规库).
 

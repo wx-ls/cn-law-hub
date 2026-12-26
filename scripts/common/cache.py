@@ -1,4 +1,4 @@
-# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
+# Modified by wx-ls (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """File-based cache with TTL support."""
 
 import hashlib

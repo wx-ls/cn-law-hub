@@ -1,6 +1,6 @@
 # MCP Access (可选接入方式)
 
-<!-- Modified by palblast (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
+<!-- Modified by wx-ls (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
 
 The skill (this repo's `SKILL.md` + `scripts/`) is the **primary** way to use
 cn-law-hub. MCP is an **additional** access path: one stdio server process that
