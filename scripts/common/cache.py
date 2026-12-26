@@ -152,11 +152,24 @@ class CacheManager:
                 return
             # Remove entries individually rather than rmdir+mkdir on self.dir
             # to avoid transient WinError 145 races on Windows.
-            for entry in list(self.dir.iterdir()):
-                if entry.is_dir() and not entry.is_symlink():
-                    shutil.rmtree(entry)
-                else:
-                    entry.unlink(missing_ok=True)
+            try:
+                entries = list(self.dir.iterdir())
+            except OSError:
+                return
+            for entry in entries:
+                try:
+                    is_junction = getattr(entry, "is_junction", lambda: False)()
+                    if entry.is_symlink() or is_junction:
+                        try:
+                            entry.unlink(missing_ok=True)
+                        except OSError:
+                            entry.rmdir()
+                    elif entry.is_dir():
+                        shutil.rmtree(entry, ignore_errors=True)
+                    else:
+                        entry.unlink(missing_ok=True)
+                except OSError:
+                    continue
 
     def stats(self) -> dict:
         if not self.dir.exists():

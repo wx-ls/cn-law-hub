@@ -1,6 +1,8 @@
 # CN Law Hub — 中国法条检索 / PRC Statute & Regulation Search for AI Agents
 
-[![GitHub](https://img.shields.io/badge/GitHub-ZongziForu%2Fcn--law--hub-blue)](https://github.com/ZongziForu/cn-law-hub) [![小红书](https://img.shields.io/badge/小红书-RedSkill%20市场-red)](http://xhslink.cn/o/3HYck1C99xr)
+[![GitHub](https://img.shields.io/badge/GitHub-palblast%2Fcn--law--hub-blue)](https://github.com/palblast/cn-law-hub) [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE) [![小红书](https://img.shields.io/badge/小红书-RedSkill%20市场-red)](http://xhslink.cn/o/3HYck1C99xr)
+
+> **衍生版本说明**：本仓库（`palblast/cn-law-hub`）基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（`8a62d5c`，Apache-2.0）修改维护。本人修改及本衍生发行版本采用 [`MITNC-1.1`](LICENSE) 许可，原上游代码保留 Apache-2.0（见 [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0)）与 [`NOTICE`](NOTICE) 声明。
 
 面向 Claude Code、Codex、Kimi 等 AI Agent 的中国大陆法条与法律法规检索 Skill，直接检索全国人大、国务院、司法部、最高人民法院等 10 个官方来源，支持具体条文检索、跨法规正文搜索、现行有效筛选与官方原文下载。
 
@@ -118,13 +120,13 @@ pip install "mcp>=2.0.0"
 | 依赖 | 仅 `requirements.txt` | 额外 `pip install "mcp>=2.0.0"` |
 | 配置 | agent 注册 skill | 见 `references/mcp_setup.md`；Claude Code 自动读 `.mcp.json` |
 
-发布版请从 [Releases](https://github.com/ZongziForu/cn-law-hub/releases) 下载 `Source code` 压缩包。
+发布版请从 [Releases](https://github.com/palblast/cn-law-hub/releases) 下载 `Source code` 压缩包。
 
 #### 方式 A：Skill 版（用 Agent 自动配置）
 
 直接把仓库链接丢给 agent，让它自己完成下载、安装依赖和注册 skill。复制以下提示词即可：
 
-> 请安装并配置这个 Skill：https://github.com/ZongziForu/cn-law-hub/releases/tag/v2.0.2
+> 请安装并配置这个 Skill：https://github.com/palblast/cn-law-hub/releases
 >
 > 从上述 release 下载 Source code 压缩包，或 clone 仓库。先阅读仓库中的 SKILL.md 和 references/setup.md，并识别当前平台正确的 skills 目录。不要直接把整个仓库复制到最终安装目录；请先下载到临时目录，再仅安装以下运行时文件：
 > - `SKILL.md`
@@ -132,6 +134,7 @@ pip install "mcp>=2.0.0"
 > - `references/`
 > - `requirements.txt`
 > - `LICENSE`
+> - `LICENSE-APACHE-2.0`
 > - `NOTICE`
 >
 > 不要拷贝 `tests/`、`pytest.ini`、`CHANGELOG.md`、`requirements-dev.txt`、`.mcp.json`、`*.pyc`、`__pycache__`。
@@ -332,7 +335,8 @@ cn-law-hub/
 ├── SKILL.md                      # 给 agent 看的 skill 主文档
 ├── README.md                     # 本文件
 ├── CHANGELOG.md                  # 更新日志
-├── LICENSE                       # Apache License 2.0 全文
+├── LICENSE                       # MITNC-1.1 衍生发行许可全文
+├── LICENSE-APACHE-2.0            # 原上游 Apache License 2.0 全文
 ├── NOTICE                        # 版权与贡献者声明（Apache-2.0 要求）
 ├── CITATION.cff                  # 机器可读引用信息
 ├── requirements.txt              # Python 依赖
@@ -531,11 +535,14 @@ The official databases are Chinese-language sources; Chinese keywords and offici
 
 ## Disclaimer
 
-CN Law Hub is licensed under the [Apache License 2.0](LICENSE): free to use, modify and redistribute, including commercially, provided copyright and license notices are retained (see [NOTICE](NOTICE)).
+This repository (`palblast/cn-law-hub`) is a derivative distribution based on upstream [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub) (commit `8a62d5c`, Apache-2.0):
 
-Historically, the project used a temporary competition license (CN Law Hub Temporary Competition License v1.1) to restrict use of the tool as a core feature of entries in the 4th Data Rule-of-Law Experimental Model Competition (第四届大学生数据法治实验模型竞赛) before 2026-09-21. By its own Section 8, that restriction expired automatically at 2026-09-21 00:00:00 CST, and the project has been licensed under Apache-2.0 since. The full text of that license remains available in the git history.
+- **Modifications by `palblast` and this derivative distribution as a whole** are licensed under the **MIT + No Capture License (`MITNC-1.1`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`, source-available, not OSI Open Source; commercial use and modification permitted for non-Excluded Parties — see [LICENSE](LICENSE)).
+- **Original upstream portions authored by `ZongziForu` and third-party contributions** remain under the **Apache License 2.0** (full text preserved in [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)) and the attribution/ownership terms in [NOTICE](NOTICE).
 
-> ⚠️ Note: this license change landed after the most recent release, so the **published release archives (up to v2.0.2) have not been updated** — their `LICENSE` is still the old temporary competition license, and they additionally contain a `LICENSE-APACHE` file. The current [`LICENSE`](LICENSE) in this repository (full Apache-2.0 text) governs; users installing from an older release may disregard the `LICENSE` and `LICENSE-APACHE` files inside the archive, as the project is in fact licensed under Apache-2.0.
+Historically, the upstream project used a temporary competition license (CN Law Hub Temporary Competition License v1.1) to restrict use of the tool as a core feature of entries in the 4th Data Rule-of-Law Experimental Model Competition (第四届大学生数据法治实验模型竞赛) before 2026-09-21. By its own Section 8, that restriction expired automatically at 2026-09-21 00:00:00 CST, and the upstream project has been licensed under Apache-2.0 since. The full text of that license remains available in the git history.
+
+> ⚠️ Note: upstream's license change landed after its v2.0.2 release, so **upstream release archives (up to v2.0.2) have not been updated** — their `LICENSE` is still the old temporary competition license, and they additionally contain a `LICENSE-APACHE` file. For original upstream portions, refer to upstream's repository and [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0) preserved in this repository.
 
 Although the license permits commercial use, large-scale extraction, mirroring, resale, or paid repackaging of official legal data is not recommended, as it may raise compliance risks. This tool does not provide legal advice; official publications remain authoritative.
 
