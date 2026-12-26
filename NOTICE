@@ -37,3 +37,17 @@ components, the license applies only to the portions authored by
 ZongziForu. If no explicit license or permission has been provided by a
 contributor, this notice should not be interpreted as creating such
 permission on that contributor's behalf.
+
+Derivative Work & License Notice (palblast)
+-------------------------------------------
+
+This repository (https://github.com/palblast/cn-law-hub) is a derivative
+work maintained and modified by palblast based on ZongziForu/cn-law-hub
+(commit 8a62d5c, licensed under Apache License 2.0).
+
+- Original upstream portions authored by ZongziForu remain under the
+  Apache License, Version 2.0 (preserved in LICENSE-APACHE-2.0), and
+  third-party contributor ownership remains as stated above.
+- Modifications authored by palblast and this derivative distribution as
+  a whole are licensed under the MIT + No Capture License (MITNC-1.1)
+  (SPDX-License-Identifier: LicenseRef-MITNC-1.1; see LICENSE).

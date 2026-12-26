@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 Download/search judicial interpretations and documents from the Supreme People's Court (最高人民法院).
 

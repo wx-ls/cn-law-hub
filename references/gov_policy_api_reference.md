@@ -1,5 +1,7 @@
 # 国务院政策文件库 API 参考
 
+<!-- Modified by palblast (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
+
 ## 基本信息
 
 - **URL**: `https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary`

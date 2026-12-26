@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 Download/search environmental regulations from the Ministry of Ecology and Environment (生态环境部法规标准).
 

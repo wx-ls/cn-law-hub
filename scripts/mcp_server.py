@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 MCP server exposing cn-law-hub's legal-data search capabilities.
 

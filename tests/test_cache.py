@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Tests for scripts/common/cache.py — cleanup_expired and _cleanup_if_due."""
 
 import json

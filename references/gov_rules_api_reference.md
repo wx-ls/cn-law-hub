@@ -1,5 +1,7 @@
 # 国家规章库 (gov.cn/zhengce/xxgk/gjgzk) 参考
 
+<!-- Modified by palblast (2026-12): derivative work under MITNC-1.1; upstream Apache-2.0 preserved in LICENSE-APACHE-2.0. -->
+
 ## 数据源
 
 - 官方站点：`https://www.gov.cn/zhengce/xxgk/gjgzk/`

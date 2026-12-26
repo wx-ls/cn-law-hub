@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Text, URL validation, and filename utility functions."""
 
 import ipaddress

@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 Shared utilities for cn-law-hub scripts.
 

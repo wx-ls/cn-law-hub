@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Tests for scripts/gov_policy_library.py — 国务院政策文件库."""
 
 import json

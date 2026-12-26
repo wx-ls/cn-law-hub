@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """File-based cache with TTL support."""
 
 import hashlib
@@ -146,9 +147,16 @@ class CacheManager:
 
     def clear(self) -> None:
         import shutil
-        if self.dir.exists():
-            shutil.rmtree(self.dir)
-            self.dir.mkdir(parents=True, exist_ok=True)
+        with self._lock:
+            if not self.dir.exists():
+                return
+            # Remove entries individually rather than rmdir+mkdir on self.dir
+            # to avoid transient WinError 145 races on Windows.
+            for entry in list(self.dir.iterdir()):
+                if entry.is_dir() and not entry.is_symlink():
+                    shutil.rmtree(entry)
+                else:
+                    entry.unlink(missing_ok=True)
 
     def stats(self) -> dict:
         if not self.dir.exists():

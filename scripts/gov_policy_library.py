@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """
 Download/search policies from the State Council Policy Document Library (国务院政策文件库).
 

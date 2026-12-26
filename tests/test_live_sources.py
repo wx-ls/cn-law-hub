@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Live smoke tests — skipped by default. Set CN_LAW_RUN_LIVE=1 to run.
 
 Each source gets a single minimal query (size=1-2). No pagination, no downloads.

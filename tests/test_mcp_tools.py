@@ -1,3 +1,4 @@
+# Modified by palblast (2026-12): bug fixes, security hardening, and MITNC-1.1 derivative distribution.
 """Tests for scripts/mcp_server.py — MCP tool routing & output shape.
 
 Requires the optional MCP dependency: `pip install "mcp>=2.0.0"`.

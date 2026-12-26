@@ -419,13 +419,14 @@ cn-law-hub/
 
 本工具仅用于学习、研究、合规核验与个人/机构内部的辅助检索。请遵守 `flk.npc.gov.cn`、`gov.cn`、`treaty.mfa.gov.cn`、`xzfg.moj.gov.cn`、`12371.cn`、`mod.gov.cn`、`fgk.chinatax.gov.cn`、`mee.gov.cn` 和 `court.gov.cn` 等官方数据库的使用规则，避免高频请求、重复批量抓取或对目标网站造成额外负担。
 
-本项目的代码许可请以仓库中的 [LICENSE](LICENSE) 文件为准。
+本仓库（`palblast/cn-law-hub`）是基于上游 [`ZongziForu/cn-law-hub`](https://github.com/ZongziForu/cn-law-hub)（提交 `8a62d5c`，Apache-2.0）修改而成的衍生发行版本：
 
-本项目采用 **Apache License 2.0** 授权：可自由使用、修改、分发，包括商业用途，只需保留版权与许可声明（见 [NOTICE](NOTICE)）。
+- **本衍生分支修改及整体分发**：采用 **MIT + No Capture License (`MITNC-1.1`)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`，非 OSI 开源协议，允许非排除方商用与修改，详见 [LICENSE](LICENSE)）。
+- **原上游代码与第三方贡献**：原作者 `ZongziForu` 原始代码仍保留 **Apache License 2.0** 授权（全文保留在 [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)），署名与权属说明详见 [NOTICE](NOTICE)。
 
-> 历史说明：本项目曾使用一份临时竞赛许可证（CN Law Hub Temporary Competition License v1.1），用于在 2026-09-21 前限制本工具被用作第四届大学生数据法治实验模型竞赛参赛作品的核心功能。按其自身第 8 节，该限制已于 **2026-09-21 00:00:00（CST）** 自动失效，此后本项目即按 Apache-2.0 授权，不再有任何使用限制。该许可证全文仍可在 git 历史中查阅。
+> 历史说明：上游项目曾使用一份临时竞赛许可证（CN Law Hub Temporary Competition License v1.1），用于在 2026-09-21 前限制本工具被用作第四届大学生数据法治实验模型竞赛参赛作品的核心功能。按其自身第 8 节，该限制已于 **2026-09-21 00:00:00（CST）** 自动失效，此后上游项目即按 Apache-2.0 授权，不再有任何使用限制。该许可证全文仍可在 git 历史中查阅。
 
-> ⚠️ 注意：上述许可证变更发生在最近一次发布之后，**已发布的 release 压缩包（截至 v2.0.2）尚未同步**——其中的 `LICENSE` 仍是旧的临时竞赛许可证，并且额外带有一个 `LICENSE-APACHE` 文件。请以本仓库当前的 [`LICENSE`](LICENSE)（Apache-2.0 全文）为准；从旧 release 安装的用户，可忽略压缩包内的 `LICENSE` 与 `LICENSE-APACHE`，本项目实际已按 Apache-2.0 授权。
+> ⚠️ 注意：上游上述许可证变更发生在最近一次发布之后，**上游已发布的 release 压缩包（截至 v2.0.2）尚未同步**——其中的 `LICENSE` 仍是旧的临时竞赛许可证，并且额外带有一个 `LICENSE-APACHE` 文件。原上游部分请以上游当前仓库及本仓库保留的 [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0) 为准。
 
 此外，尽管许可证允许，本项目仍不建议**大量抓取官方法律数据库、镜像官方数据、转售数据、包装成收费数据服务**等可能涉及官方数据再利用合规风险的商业化采集行为。上述行为访问量较大，可能影响目标网站正常运营，且带有盈利性，具有合规风险。使用者应自行评估其使用场景的合法性、合规性和对官方公共资源的影响。
 
